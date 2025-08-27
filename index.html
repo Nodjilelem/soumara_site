@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soumara - Accueil</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+  </script>
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- HEADER -->
+  <header class="relative bg-cover bg-center text-white h-96" style="background-image: url('images/img2.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+    <nav class="relative z-10 container mx-auto flex justify-between items-center py-4">
+      
+      <a href="index.html" class="flex items-center space-x-2">
+        <img src="images/logo.png" alt="Logo Soumara" class="h-10 w-auto mb-4 rounded-full bg-white bg-opacity-70 p-2 shadow-lg">
+        <span class="font-bold text-xl">Soumara</span>
+      </a>
+
+      <!-- Menu desktop -->
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="index.html" class="hover:text-yellow-400">Accueil</a></li>
+        <li><a href="menu.html" class="hover:text-yellow-400">Menu</a></li>
+        <li><a href="galerie.html" class="hover:text-yellow-400">Galerie</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400">Contact</a></li>
+      </ul>
+
+      <!-- Bouton menu mobile -->
+      <button class="md:hidden" onclick="toggleMenu()">☰</button>
+    </nav>
+
+    <!-- Menu mobile -->
+    <div id="mobile-menu" class="md:hidden hidden px-4 relative z-10">
+      <a href="index.html" class="block py-2 hover:text-yellow-400">Accueil</a>
+      <a href="menu.html" class="block py-2 hover:text-yellow-400">Menu</a>
+      <a href="galerie.html" class="block py-2 hover:text-yellow-400">Galerie</a>
+      <a href="contact.html" class="block py-2 hover:text-yellow-400">Contact</a>
+    </div>
+
+    <!-- Hero -->
+    <div class="relative z-10 flex flex-col justify-center items-center h-full text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Bienvenue au Restaurant Soumara</h1>
+      <p class="text-lg md:text-2xl mb-6">Saveurs authentiques libanaises au Tchad</p>
+      <a href="#features" class="bg-blue-500 text-black px-6 py-3 rounded-lg font-semibold hover:bg-blue-400">Découvrir nos points forts</a>
+    </div>
+  </header>
+
+  <section id="features" class="container mx-auto py-16 text-center">
+  <h2 class="text-3xl font-bold mb-12">Nos Points Forts</h2>
+  <div class="grid md:grid-cols-3 gap-8">
+    
+    <!-- Bloc Cuisine -->
+    <div class="p-6 bg-white rounded-lg shadow-lg">
+      <h3 class="text-xl font-semibold mb-2">Cuisine Authentique</h3>
+      <p>Découvrez des plats libanais préparés avec des ingrédients frais et de qualité.</p>
+    </div>
+    
+    <!-- Bloc Ambiance -->
+    <div class="p-6 bg-white rounded-lg shadow-lg">
+      <h3 class="text-xl font-semibold mb-2">Ambiance Conviviale</h3>
+      <p>Profitez d’un cadre chaleureux et accueillant pour vos repas en famille ou entre amis.</p>
+    </div>
+    
+    <!-- Bloc Service -->
+    <div class="p-6 bg-white rounded-lg shadow-lg">
+      <h3 class="text-xl font-semibold mb-2">Service Rapide</h3>
+      <p>Notre équipe vous garantit un service efficace et attentionné à chaque visite.</p>
+    </div>
+    
+  </div>
+</section>
+
+
+  <!-- SECTION GALERIE -->
+  <section id="galerie" class="container mx-auto py-16 text-center">
+    <h2 class="text-3xl font-bold mb-12">Galerie</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="galerie-detail1.html"><img src="images/plat1.jpg" alt="Plat 1" class="rounded-lg shadow-lg hover:scale-105 transform transition"></a>
+      <a href="galerie-detail2.html"><img src="images/plat2.jpg" alt="Plat 2" class="rounded-lg shadow-lg hover:scale-105 transform transition"></a>
+      <a href="galerie-detail3.html"><img src="images/plat3.jpg" alt="Plat 3" class="rounded-lg shadow-lg hover:scale-105 transform transition"></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="bg-blue-200 text-gray-800 h-64">
+    <div class="flex flex-col justify-center items-center h-full space-y-4">
+      <p>&copy; 2025 Restaurant Soumara - Tous droits réservés</p>
+      <p>Adresse : Moundou, Tchad | Tel : +235 62 21 98 98</p>
+      <div class="flex space-x-6">
+        <a href="https://www.facebook.com" target="_blank" class="hover:text-yellow-500">Facebook</a>
+        <a href="https://www.instagram.com" target="_blank" class="hover:text-yellow-500">Instagram</a>
+        <a href="https://www.twitter.com" target="_blank" class="hover:text-yellow-500">Twitter</a>
+        <a href="https://www.whatsapp.com" target="_blank" class="hover:text-yellow-500">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
